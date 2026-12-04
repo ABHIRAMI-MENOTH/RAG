@@ -22,3 +22,15 @@ print("\nCollection Name:")
 
 print(collection.name)
 
+
+# 5. Count records
+print("\nTotal Records:")
+
+print(collection.count())
+
+
+# 6. Preview records
+print("\nPreview Records:")
+
+print(collection.peek())
+
