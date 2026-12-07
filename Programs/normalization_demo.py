@@ -77,3 +77,21 @@ normalized_embeddings = model.encode(
     convert_to_numpy=True
 )
 
+
+# ==========================================
+# STEP 6: Display Normalized Embeddings
+# ==========================================
+
+print("\n========== NORMALIZED EMBEDDINGS ==========\n")
+
+for i, embedding in enumerate(normalized_embeddings):
+
+    magnitude = np.linalg.norm(embedding)
+
+    print(f"Sentence {i + 1}: {sentences[i]}")
+    print("Vector dimensions:", len(embedding))
+    print("Vector magnitude:", magnitude)
+    print("First 5 vector values:", embedding[:5])
+
+    print("----------------------------------------")
+
