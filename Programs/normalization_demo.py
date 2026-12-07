@@ -66,3 +66,14 @@ normalized_embeddings_manual = np.array(
     normalized_embeddings_manual
 )
 
+
+# ==========================================
+# STEP 5: Normalize Using Sentence Transformers
+# ==========================================
+
+normalized_embeddings = model.encode(
+    sentences,
+    normalize_embeddings=True,
+    convert_to_numpy=True
+)
+
