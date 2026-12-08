@@ -30,3 +30,21 @@ print("File Name:", PDF_PATH.name)
 
 print("Total Pages:", len(reader.pages))
 
+
+# ==========================================
+# STEP 4: Extract Text Page by Page
+# ==========================================
+
+print("\n========== EXTRACTED TEXT ==========\n")
+
+for page_number, page in enumerate(reader.pages, start=1):
+
+    text = page.extract_text() or ""
+
+    print(f"\nPAGE {page_number}")
+
+    print("------------------------------------")
+
+    print(text)
+
+    print("------------------------------------")
