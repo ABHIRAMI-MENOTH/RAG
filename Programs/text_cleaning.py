@@ -25,3 +25,32 @@ def clean_text(text):
     return text
 
 
+# Sample extracted text
+
+raw_text = """
+    Amazon     EC2
+
+
+    provides       scalable
+    computing capacity
+    in the AWS cloud.
+
+
+    It allows users to launch
+    virtual servers.
+"""
+
+
+# Clean the text
+
+cleaned_text = clean_text(raw_text)
+
+
+print("========== ORIGINAL TEXT ==========")
+
+print(raw_text)
+
+
+print("\n========== CLEANED TEXT ==========")
+
+print(cleaned_text)
